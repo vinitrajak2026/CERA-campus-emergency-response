@@ -1,0 +1,6 @@
+{
+  "name": "CERA — Campus Emergency Response Assistant",
+  "description": "AI Multi-Agent Campus Emergency Response & Resource Coordination System with real-time multi-agent dispatch, route recalculation, and human-in-the-loop approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
